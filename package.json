@@ -44,10 +44,10 @@
     "analyze": "source-map-explorer build/static/js/main.*",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject",
-    "build-css": "node-sass-chokidar --include-path ./src/scss --include-path ./node_modules src/scss -o src/css",
+    "build-css": "node init && node-sass-chokidar --include-path ./src/scss --include-path ./node_modules src/scss -o src/css",
     "watch-css": "npm run build-css && node-sass-chokidar --include-path ./src/scss --include-path ./node_modules src/scss -o src/css --watch --recursive",
-    "start-js": "react-scripts start",
-    "start": "npm-run-all -p watch-css start-js",
-    "build": "npm run build-css && react-scripts build"
+    "start-js": "node init && react-scripts start",
+    "start": "node init && npm-run-all -p watch-css start-js",
+    "build": "node init && npm run build-css && react-scripts build"
   }
 }

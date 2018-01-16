@@ -59,7 +59,7 @@
     "url": "git+https://github.com/LouisBarranqueiro/reapop-theme-bootstrap.git"
   },
   "scripts": {
-    "build": "node-sass src/styles/styles.scss -o lib",
+    "build": "node init && node-sass src/styles/styles.scss -o lib",
     "prepublish": "npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
